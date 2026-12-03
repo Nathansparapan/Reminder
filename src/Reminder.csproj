@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <AssemblyTitle>Reminder</AssemblyTitle>
+    <Product>Reminder</Product>
+    <Description>Assistente de lembretes para Windows</Description>
+    <ApplicationManifest Condition="'$(ApplicationManifest)' == ''">Reminder.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(ReminderTests)' == 'true'">
+    <OutputType>Exe</OutputType>
+    <DisableWinExeOutputInference>true</DisableWinExeOutputInference>
+    <StartupObject>Reminder.SmokeTests</StartupObject>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Data.Sqlite" Version="10.0.15" />
+    <EmbeddedResource Include="../installer/Guide.txt" LogicalName="Reminder.Guide.txt" />
+    <Compile Include="../tests/SmokeTests.cs" Condition="'$(ReminderTests)' == 'true'" />
+  </ItemGroup>
+</Project>

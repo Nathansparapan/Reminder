@@ -1,0 +1,12 @@
+Agendar por texto
+Escreva a tarefa no campo Novo lembrete.	Escolha a data e a prioridade. Digite a hora no formato HH:mm.	Clique em Agendar lembrete. Se escreveu uma frase com horário, use Interpretar frase antes de salvar.
+Retornar chamado amanhã às 14:00, prioridade alta.
+Agendar por voz
+Clique em Gravar por voz ou use o atalho definido em Configurações.	Diga a tarefa e o horário. Encerre a gravação para abrir a revisão.	Confira a data e a hora reconhecidas antes de clicar em Confirmar lembrete.
+Me lembre amanhã às 17:50 de retornar o chamado.
+Responder ao alerta
+Na hora marcada, leia o aviso que aparece na tela.	Terminou a tarefa? Clique em Concluir.	Precisa de mais tempo? Escolha um intervalo e clique em Adiar.
+Escolha 10 min e clique em Adiar para receber um novo aviso em dez minutos.
+Bandeja e configurações
+Ao entrar no Windows, procure o ícone do Reminder perto do relógio.	Use o menu da bandeja para abrir o app ou iniciar uma gravação.	Em Configurações, você pode mudar o microfone, o atalho e o tema.
+Para rever estas etapas, abra Ajuda na janela ou no menu da bandeja.

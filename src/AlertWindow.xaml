@@ -1,0 +1,31 @@
+<Window x:Class="Reminder.AlertWindow" x:ClassModifier="internal"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Reminder — Lembrete" Width="446" SizeToContent="Height" ResizeMode="NoResize" WindowStyle="None"
+        ShowInTaskbar="False" ShowActivated="False" Topmost="True"
+        FontFamily="Segoe UI" FontSize="14" Background="{DynamicResource Canvas}"
+        Foreground="{DynamicResource Ink}" Language="pt-BR" UseLayoutRounding="True">
+    <Window.Resources><ResourceDictionary Source="DesktopStyles.xaml"/></Window.Resources>
+    <Border Style="{StaticResource Panel}" Margin="12" Padding="17">
+        <StackPanel>
+            <DockPanel Margin="0,0,0,10">
+                <Border DockPanel.Dock="Right" Background="{DynamicResource Subtle}" CornerRadius="8" Padding="8,4">
+                    <TextBlock x:Name="PriorityLabel" Foreground="{DynamicResource AccentInk}" FontWeight="SemiBold" FontSize="12"/>
+                </Border>
+                <TextBlock Text="Hora do lembrete" FontSize="19" FontWeight="SemiBold" VerticalAlignment="Center"/>
+            </DockPanel>
+            <ScrollViewer MaxHeight="102" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
+                <TextBlock x:Name="TaskLabel" TextWrapping="Wrap" FontSize="21" FontWeight="SemiBold"/>
+            </ScrollViewer>
+            <TextBlock x:Name="DueLabel" Foreground="{DynamicResource Muted}" Margin="0,7,0,0"/>
+            <TextBlock x:Name="QueueLabel" Foreground="{DynamicResource Muted}" Visibility="Collapsed"/>
+            <WrapPanel Margin="0,13,0,0">
+                <ComboBox x:Name="SnoozeChoice" Width="96" Height="38" Margin="0,0,5,0"
+                          AutomationProperties.Name="Tempo para adiar" FontSize="14" Style="{StaticResource DurationPicker}"/>
+                <Button Content="Adiar" Margin="0,0,5,0" Padding="10,4" Click="SnoozeClick"/>
+                <Button Content="Abrir agenda" Margin="0,0,5,0" Padding="10,4" Click="OpenClick"/>
+                <Button Content="Concluir" Style="{StaticResource Primary}" Padding="10,4" Click="CompleteClick"/>
+            </WrapPanel>
+        </StackPanel>
+    </Border>
+</Window>
