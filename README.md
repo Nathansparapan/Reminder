@@ -2,10 +2,18 @@
 
 Assistente de lembretes para Windows 11 x64. A agenda fica no computador e o Reminder continua na bandeja quando a janela é fechada.
 
+## Baixar para Windows
+
+**[Baixar o Reminder 2.1.3 para Windows 11 x64](https://github.com/Nathansparapan/Reminder/releases/download/v2.1.3/Instalar-Reminder-2.1.3.exe)**
+
+O instalador e o manual de referência estão na [página da versão 2.1.3](https://github.com/Nathansparapan/Reminder/releases/tag/v2.1.3).
+
+![Agenda do Reminder em tema claro com lembretes de exemplo](reminder-agenda.png)
+
 ## Instalar e usar
 
 1. Se estiver atualizando, clique com o botão direito no ícone da bandeja e escolha **Encerrar Reminder**.
-2. Abra `dist\Instalar-Reminder-2.1.3.exe` e confirme a solicitação do Windows usando a conta que utiliza o Reminder. Após a instalação ou atualização, o executável abre o Reminder com o guia **Como usar**. Se você iniciou o EXE como administrador, abra o Reminder pelo menu Iniciar ao concluir. Nos próximos logins, o atalho da pasta **Inicializar** abre o Reminder na bandeja.
+2. Abra o instalador baixado acima e confirme a solicitação do Windows usando a conta que utiliza o Reminder. Após a instalação ou atualização, o executável abre o Reminder com o guia **Como usar**. Se você iniciou o EXE como administrador, abra o Reminder pelo menu Iniciar ao concluir. Nos próximos logins, o atalho da pasta **Inicializar** abre o Reminder na bandeja.
 3. Digite a tarefa e escolha a data, a hora e a prioridade. Digite `0212`, `02 12` ou `02/12` para completar a data com o ano atual do Windows. Digite `1755` para preencher `17:55` ou `17` para preencher `17:00`. Pressione **Enter** ou saia do campo para completar o formato. Se escrever uma frase com horário, clique em **Interpretar frase** para preencher os campos. Confira os dados e clique em **Agendar lembrete**.
 4. Na agenda, os cartões mostram o horário e a prioridade. Selecione um cartão para editar, concluir ou excluir o lembrete.
 
@@ -13,10 +21,10 @@ Na primeira abertura, o Reminder mostra o guia **Como usar** dentro da janela pr
 
 ### Instalação do MSI pela equipe de TI
 
-O arquivo MSI também é gerado separadamente para implantação. Para executá-lo diretamente, inicie o Windows Installer em um terminal já elevado na conta que usa o Reminder. Isso vale especialmente para atualizações de versões antigas, cuja remoção pode falhar com 2503 se a sessão de instalação for iniciada sem elevação.
+O arquivo MSI é gerado separadamente ao compilar o projeto e não é necessário para instalar pela release. Para executá-lo diretamente, inicie o Windows Installer em um terminal já elevado na conta que usa o Reminder. Isso vale especialmente para atualizações de versões antigas, cuja remoção pode falhar com 2503 se a sessão de instalação for iniciada sem elevação.
 
 ```powershell
-msiexec.exe /i "D:\Projeto Reminder\dist\Reminder-2.1.3.msi" /norestart /L*v "$env:TEMP\Reminder-install.log"
+msiexec.exe /i ".\dist\Reminder-2.1.3.msi" /norestart /L*v "$env:TEMP\Reminder-install.log"
 ```
 
 O MSI mostra somente a interface de instalação do Windows e cria o atalho `Reminder.lnk` na pasta **Inicializar** da conta que efetuou a instalação. Depois de instalar pelo MSI, abra o Reminder pelo menu Iniciar. O guia aparece dentro do aplicativo na primeira vez que você abre a agenda dessa versão.
